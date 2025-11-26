@@ -1,0 +1,10 @@
+create database t1;
+use t1;
+create table ex1(rollno int);
+create table ex2(rollno int);
+insert into ex1 (rollno) values (1),(2),(3);
+insert into ex2 (rollno) values (1),(2),(3);
+alter table ex1 add (name varchar(10));
+set sql_safe_updates=0;
+update ex1 set rollno=1,name="Asharay";
+select * from ex1;
